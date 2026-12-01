@@ -1,0 +1,16 @@
+{
+    "full_name": "Mukesh Manoharan",
+    "name": "Mukesh",
+    "current_role": "Software Engineer",
+    "location": "San Francisco, CA",
+    "email": "mukesh.manoharan@example.com",
+    "linkedin": "linkedin.com/in/mukeshmanoharan",
+    "specialties": [
+        "Python",
+        "JavaScript",
+        "Machine Learning",
+        "Data Analysis",
+        "Web Development"
+    ],
+    "years_experience": 10
+}

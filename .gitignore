@@ -1,0 +1,49 @@
+# Environment and local secrets
+.env*
+!.env.example
+!.env.*.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node.js and frontend build output
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Terraform local state and configuration
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+
+# Generated Lambda package
+lambda-package/
+lambda-deployment.zip
+
+# Runtime conversation memory
+memory/*.json
+
+# OS and editor files
+.DS_Store
+*.swp
+.idea/
